@@ -644,6 +644,8 @@ function runTyping() {
     <!-- ============ 公众号文章 ============ -->
     <div class="container articles-news reveal">
       <div class="articles">
+        <a href="https://mp.weixin.qq.com/s/XEGYefMVu60OUJfq-sI6DA" target="_blank" rel="noreferrer">素言5.4.1：不用配 Key、不用下载模型，按住说话、松手上屏<span class="src">但丁自留地</span></a>
+        <a href="https://mp.weixin.qq.com/s/8PRqsSt0K69VBdOc8BJTPg" target="_blank" rel="noreferrer">聊一聊进行中的素言菜单重构及UI设计<span class="src">但丁自留地</span></a>
         <a href="https://mp.weixin.qq.com/s/LdhB4zrgTLQOdgug-76yyg" target="_blank" rel="noreferrer">素言5.3.0发布，灵活适配多种输入方案<span class="src">但丁自留地</span></a>
         <a href="https://mp.weixin.qq.com/s/N8UdTwUFyCVq_CqfU5NWCA" target="_blank" rel="noreferrer">素言新版本5.2.1发布：五笔爱好者福音<span class="src">但丁自留地</span></a>
         <a href="https://mp.weixin.qq.com/s/63I3Llu4IT65SIkefTFYUA" target="_blank" rel="noreferrer">素言新增自定义皮肤共享&皮肤社区<span class="src">但丁自留地</span></a>
