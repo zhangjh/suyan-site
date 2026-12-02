@@ -5,7 +5,7 @@ import { ref, onMounted, onBeforeUnmount } from 'vue'
 const playingVideo = ref(null)
 const videos = [
   { bvid: 'BV1zDFozyETF', cover: '/demo-cover.jpg', label: '普通输入模式', desc: '打字、候选、皮肤切换全流程', coverAlt: '普通输入模式演示视频封面', w: 1920, h: 1080 },
-  { bvid: 'BV1vBcEzAE8z', cover: '/image-4.png', label: '语音输入模式', desc: '旧版演示 · 快捷键启动，即说即输', coverAlt: '语音输入模式演示视频封面', w: 534, h: 323 },
+  { bvid: 'BV1s3yXzQEgz', cover: '/voice-demo-cover.jpg', label: '语音输入模式', desc: '按住说话，松手上屏', coverAlt: '重构后语音输入模式演示视频封面', w: 1152, h: 720 },
 ]
 function playVideo(bvid) {
   playingVideo.value = bvid
@@ -398,7 +398,7 @@ function runTyping() {
       <div class="section-head reveal">
         <p class="eyebrow">Demo · 眼见为实</p>
         <h2 class="section-title">看它如何工作</h2>
-        <p class="section-desc">真实使用场景录制，不过版本有点旧了。</p>
+        <p class="section-desc">真实使用场景录制，点击即可观看。</p>
       </div>
       <div class="demo-videos">
         <div class="video-card reveal" v-for="v in videos" :key="v.bvid" @click="playingVideo !== v.bvid && playVideo(v.bvid)">
